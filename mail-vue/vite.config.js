@@ -25,8 +25,13 @@ export default defineConfig(({mode}) => {
                     theme_color: '#FFFFFF',
                     icons: [
                         {
-                            src: 'mail-pwa.png',
+                            src: 'mail-pwa.png?v=xkhd',
                             sizes: '192x192',
+                            type: 'image/png',
+                        },
+                        {
+                            src: 'xkhd-512.png',
+                            sizes: '512x512',
                             type: 'image/png',
                         }
                     ],

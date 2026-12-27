@@ -248,7 +248,7 @@ async function folderCommand(item, command) {
   }
 }
 
-const logoUrl = `${import.meta.env.BASE_URL}mail.png`
+const logoUrl = `${import.meta.env.BASE_URL}mail.png?v=xkhd`
 const titleUsesDisplayFont = computed(() => !/\p{Script=Han}/u.test(settingStore.settings.title || ''))
 
 function openCompose() {
